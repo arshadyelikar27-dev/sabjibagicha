@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style type="text/css">
+      html, body, #mapDiv {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="mapDiv"></div>
+      
+    <script nonce="T9x0TzavofdcztvfgJlV0Q">
+      function onEmbedLoad() {
+        initEmbed([null,null,null,null,null,[[[2,"spotlit",null,null,null,null,null,[null,null,null,null,null,null,null,null,null,null,11,null,[null,null,null,null,null,null,null,null,null,null,null,null,null,1]]]],null,null,[[null,null,null,null,null,null,null,null,null,null,null,null,null,[[["4309807405422135133","12110919900911960432"],"/g/11w418n6bw",null,[184031849,765695285],null,null,null,null,null,null,null,null,null,null,"gcid:house_cleaning_service"],0,0,null,null,0,null,0]]]],null,["en","in"],[null,null,null,"/maps/api/js/ApplicationService.GetEntityDetails","/maps/embed/upgrade204",null,"/maps/embed/record204"],null,null,null,null,null,null,null,null,"CWKSaoSHEdC1hvcPxp2uwQU",null,null,null,[[[946.4438271649188,76.56952849999999,18.4031849],[0,0,0],null,13.10000038146973],null,0,[["0x3bcf83003a88c75d:0xa812a17bc5110170","HELLO DIAL, Golden Jubilee Rd, near Sahara Hospital, Ayesha Colony, Sawe Wadi, Latur, Maharashtra 413512",[18.4031849,76.56952849999999],"12110919900911960432"],"HELLO DIAL",["Golden Jubilee Rd","near Sahara Hospital, Ayesha Colony, Sawe Wadi","Latur, Maharashtra 413512"],4.5,"269 reviews",null,null,"097640 15111",null,null,null,["/url?q=https://hellodials.com/\u0026opi=79508299\u0026sa=U\u0026ved=0ahUKEwjEr6iDgsWWAxXQmuEIHcaOK1gQ61gIFSgQ\u0026usg=AOvVaw0SB8FH0_jpryENmwVvkPxE","hellodials.com",null,"0ahUKEwjEr6iDgsWWAxXQmuEIHcaOK1gQ61gIFSgQ"],"House cleaning service","Golden Jubilee Rd, near Sahara Hospital, Ayesha Colony, Sawe Wadi, Latur, Maharashtra 413512",null,null,null,null,null,null,null,null,null,null,null,null,null,"ChIJXceIOgCDzzsRcAERxXuhEqg",null,null,"0ahUKEwjEr6iDgsWWAxXQmuEIHcaOK1gQ8BcIAigA",null,null,["tel:09764015111"],null,null,null,1,["0ahUKEwjEr6iDgsWWAxXQmuEIHcaOK1gQqtMBCA0oCg",["7JCRCH39+7R"],["CH39+7R Latur, Maharashtra"],2],[[["Saturday",6,[2026,8,29],[["10 am–6 pm",[[10],[18]]]],0,1],["Sunday",7,[2026,8,30],[["10 am–6 pm",[[10],[18]]]],0,1],["Monday",1,[2026,8,31],[["10 am–6 pm",[[10],[18]]]],0,1],["Tuesday",2,[2026,9,1],[["10 am–6 pm",[[10],[18]]]],0,1],["Wednesday",3,[2026,9,2],[["10 am–6 pm",[[10],[18]]]],0,1],["Thursday",4,[2026,9,3],[["10 am–6 pm",[[10],[18]]]],0,1],["Friday",5,[2026,9,4],[["10 am–6 pm",[[10],[18]]]],0,1]],[["Saturday",6,[2026,8,29],[["10 am–6 pm",[[10],[18]]]],0,1],0,1,null,["Open · Closes 6 pm",[[0,4,[null,[4281040703,4285388172]]]]],["Open · Closes 6 pm",[[0,4,[null,[4281040703,4285388172]]]]],null,[17],["Open",[[0,4,[null,[4281040703,4285388172]]]]]],6,null,null,null,1]]],null,null,null,0,null,null,null,null,null,null,[1]]);
+      }
+      function onApiLoad() {
+        var embed = document.createElement('script');
+        embed.src = "https://maps.gstatic.com/maps-api-v3/embed/js/66/2d/init_embed.js";
+        document.body.appendChild(embed);
+      }
+    </script>
+    <link rel="preload" href="https://maps.gstatic.com/maps-api-v3/embed/js/66/2d/init_embed.js" nonce="T9x0TzavofdcztvfgJlV0Q" as="script" />
+    <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCmL18misQw9KdwqGaw3zHkitj8vG6QF2Y&amp;paint_origin=&amp;libraries=geometry,search&amp;v=weekly&amp;loading=async&amp;language=en&amp;region=in&amp;experimentation=allowed&amp;callback=onApiLoad" nonce="T9x0TzavofdcztvfgJlV0Q" async defer></script>
+  </body>
+</html>
