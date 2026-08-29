@@ -27,8 +27,8 @@ export default function Home({ setCurrentPage }) {
           HERO BANNER — animated gradient + floating orbs
           ═══════════════════════════════════════════════════ */}
       <section
-        className="hero-bg-animated"
-        style={{ position: 'relative', overflow: 'hidden', minHeight: '94vh', display: 'flex', alignItems: 'center' }}
+        className="hero-bg-animated hero-section"
+        style={{ position: 'relative', overflow: 'hidden', minHeight: '92vh', display: 'flex', alignItems: 'center' }}
       >
         {/* Floating background orbs */}
         <div className="orb orb-1" />
@@ -45,27 +45,29 @@ export default function Home({ setCurrentPage }) {
           style={{
             position: 'absolute', inset: 0,
             width: '100%', height: '100%',
-            objectFit: 'cover', zIndex: 0,
-            opacity: 0.22,
+            objectFit: 'cover', objectPosition: 'center',
+            zIndex: 0,
+            opacity: 0.28,
+            filter: 'saturate(1.2) brightness(0.9)',
           }}
         />
-        {/* Radial glow overlay */}
+        {/* Radial & linear glow overlay for high text contrast */}
         <div
           style={{
             position: 'absolute', inset: 0, zIndex: 1,
-            background: 'radial-gradient(ellipse at 65% 40%, rgba(16,185,129,0.18) 0%, transparent 60%), radial-gradient(ellipse at 15% 80%, rgba(234,179,8,0.12) 0%, transparent 50%)',
+            background: 'linear-gradient(180deg, rgba(1,26,16,0.72) 0%, rgba(2,44,34,0.85) 60%, rgba(4,120,87,0.92) 100%), radial-gradient(ellipse at 70% 30%, rgba(16,185,129,0.25) 0%, transparent 65%)',
           }}
         />
 
         {/* Hero Content */}
         <div
           className="container hero-content"
-          style={{ position: 'relative', zIndex: 2, padding: '100px 24px 80px' }}
+          style={{ position: 'relative', zIndex: 2, padding: '90px 24px 60px', width: '100%' }}
         >
-          <div style={{ maxWidth: '760px' }}>
+          <div style={{ maxWidth: '780px' }}>
             {/* Badge */}
             <div className="reveal hero-badge">
-              <ShieldCheck size={14} />
+              <ShieldCheck size={15} />
               100% Organic Terrace Farming • Maharashtra
             </div>
 
@@ -74,7 +76,7 @@ export default function Home({ setCurrentPage }) {
               Fresh Organic Veggies<br />
               <span
                 style={{
-                  background: 'linear-gradient(135deg, #eab308, #fde047)',
+                  background: 'linear-gradient(135deg, #facc15 0%, #eab308 50%, #fef08a 100%)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
                   backgroundClip: 'text',
@@ -91,32 +93,32 @@ export default function Home({ setCurrentPage }) {
 
             {/* CTA Buttons */}
             <div
-              className="reveal btn-wrap-mobile"
-              style={{ display: 'flex', flexWrap: 'wrap', gap: '14px', marginBottom: '50px' }}
+              className="reveal hero-btn-group"
+              style={{ display: 'flex', flexWrap: 'wrap', gap: '14px', marginBottom: '40px' }}
             >
               <a
                 href={siteData.contactDetails.whatsappUrl}
                 target="_blank" rel="noreferrer"
                 className="btn btn-whatsapp"
-                style={{ padding: '14px 34px', fontSize: '1rem' }}
+                style={{ padding: '14px 28px', fontSize: '0.98rem' }}
               >
-                <MessageCircle size={20} /> 📲 WhatsApp
+                <MessageCircle size={19} /> WhatsApp
               </a>
               <a
                 href={`tel:${siteData.contactDetails.phone}`}
                 className="btn btn-call"
-                style={{ padding: '14px 34px', fontSize: '1rem' }}
+                style={{ padding: '14px 28px', fontSize: '0.98rem' }}
               >
-                <Phone size={20} /> 📞 Call Us
+                <Phone size={19} /> Call Us
               </a>
               <button
                 onClick={() => handleNavigate('contact')}
-                className="btn"
+                className="btn btn-consult"
                 style={{
                   background: 'rgba(255,255,255,0.12)',
                   color: '#ffffff',
                   border: '1.5px solid rgba(255,255,255,0.3)',
-                  padding: '14px 34px', fontSize: '1rem',
+                  padding: '14px 28px', fontSize: '0.98rem',
                   WebkitBackdropFilter: 'blur(8px)',
                   backdropFilter: 'blur(8px)',
                 }}
@@ -125,44 +127,26 @@ export default function Home({ setCurrentPage }) {
               </button>
             </div>
 
-            {/* Stats Row */}
-            <div
-              className="reveal stagger hero-stats"
-              style={{
-                display: 'flex', flexWrap: 'wrap', gap: '0',
-                borderTop: '1px solid rgba(255,255,255,0.12)',
-                paddingTop: '28px',
-              }}
-            >
-              {STATS.map((s, i) => (
-                <div
-                  key={i}
-                  className="reveal hero-stat-item"
-                  style={{
-                    padding: '0 28px 0 0',
-                    borderRight: i < STATS.length - 1 ? '1px solid rgba(255,255,255,0.12)' : 'none',
-                    marginRight: '28px',
-                  }}
-                >
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: '#a7f3d0', marginBottom: '4px' }}>
-                    {s.icon}
+            {/* Stats Row / Grid */}
+            <div className="reveal stagger hero-stats-container">
+              <div className="hero-stats-grid">
+                {STATS.map((s, i) => (
+                  <div key={i} className="hero-stat-card">
+                    <div className="hero-stat-icon-wrap">{s.icon}</div>
+                    <div className="hero-stat-val">{s.value}</div>
+                    <div className="hero-stat-lbl">{s.label}</div>
                   </div>
-                  <div style={{ fontSize: '1.9rem', fontWeight: 900, color: '#eab308', fontFamily: 'var(--font-secondary)', lineHeight: 1 }}>
-                    {s.value}
-                  </div>
-                  <div style={{ fontSize: '0.8rem', color: '#6ee7b7', fontWeight: 600, marginTop: '2px' }}>
-                    {s.label}
-                  </div>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </div>
 
         {/* Scroll indicator */}
         <div
+          className="hero-scroll-indicator"
           style={{
-            position: 'absolute', bottom: '28px', left: '50%',
+            position: 'absolute', bottom: '24px', left: '50%',
             transform: 'translateX(-50%)',
             display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px',
             color: 'rgba(167,243,208,0.6)', fontSize: '0.72rem',
@@ -171,7 +155,7 @@ export default function Home({ setCurrentPage }) {
           }}
         >
           Scroll to Explore
-          <div style={{ width: '1.5px', height: '40px', background: 'linear-gradient(to bottom, rgba(167,243,208,0.6), transparent)' }} />
+          <div style={{ width: '1.5px', height: '36px', background: 'linear-gradient(to bottom, rgba(167,243,208,0.6), transparent)' }} />
         </div>
       </section>
 
@@ -491,16 +475,16 @@ export default function Home({ setCurrentPage }) {
               href={siteData.contactDetails.whatsappUrl}
               target="_blank" rel="noreferrer"
               className="btn btn-whatsapp"
-              style={{ padding: '15px 38px', fontSize: '1.05rem' }}
+              style={{ padding: '14px 34px', fontSize: '1rem' }}
             >
-              <MessageCircle size={20} /> 📲 WhatsApp
+              <MessageCircle size={19} /> WhatsApp
             </a>
             <a
               href={`tel:${siteData.contactDetails.phone}`}
               className="btn btn-call"
-              style={{ padding: '15px 38px', fontSize: '1.05rem' }}
+              style={{ padding: '14px 34px', fontSize: '1rem' }}
             >
-              <Phone size={20} /> 📞 Call Us
+              <Phone size={19} /> Call Us
             </a>
           </div>
         </div>

@@ -24,7 +24,7 @@ export const siteData = {
     }
   },
   home: {
-    bannerImg: "/images/bn001.jpg",
+    bannerImg: "/images/hero-bg.jpg",
     about: {
       title: "About SabjiBagicha",
       description: "We are passionate about making every home in Maharashtra healthier with fresh, organic vegetables grown right on your terrace or balcony."
