@@ -36,6 +36,7 @@ export default function Home({ setCurrentPage }) {
 
         {/* Banner image with layered overlays */}
         <img
+          className="hero-banner-img"
           src={siteData.home.bannerImg}
           alt=""
           aria-hidden="true"
