@@ -154,9 +154,8 @@ p { color: var(--text-body); font-weight: 400; }
   text-align: center;
   margin-bottom: 1.1rem;
   position: relative;
-  display: inline-block;
-  left: 50%;
-  transform: translateX(-50%);
+  display: block;
+  width: 100%;
   color: var(--text-heading);
   letter-spacing: -0.5px;
 }
@@ -398,6 +397,44 @@ p { color: var(--text-body); font-weight: 400; }
   animation: gradientShift 8s ease infinite;
 }
 
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(16,185,129,0.15);
+  border: 1px solid rgba(52,211,153,0.4);
+  color: #6ee7b7;
+  padding: 7px 18px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 22px;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.hero-desc {
+  font-size: clamp(1rem, 2.2vw, 1.2rem);
+  color: #a7f3d0;
+  margin-bottom: 38px;
+  line-height: 1.7;
+  max-width: 580px;
+  font-weight: 500;
+}
+
+.hero-title {
+  font-size: clamp(2.4rem, 6vw, 4rem);
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 22px;
+  text-shadow: 0 4px 16px rgba(0,0,0,0.3);
+  font-family: var(--font-secondary);
+  letter-spacing: -1px;
+}
+
 /* ─── Stat / Counter Cards ─── */
 .stat-counter {
   font-size: 2.8rem;
@@ -591,32 +628,37 @@ p { color: var(--text-body); font-weight: 400; }
 }
 
 @media (max-width: 767px) {
-  .section { padding: 50px 0; }
-  .section-padding-sm { padding: 36px 0; }
-  .section-title { font-size: 1.7rem; margin-bottom: 0.8rem; }
-  .section-desc  { font-size: 0.95rem; margin-bottom: 2rem; padding: 0 10px; }
-  .btn { padding: 12px 24px; font-size: 0.9rem; width: 100%; justify-content: center; }
-  .btn-wrap-mobile { flex-direction: column; width: 100%; gap: 12px !important; }
+  .section { padding: 40px 0; }
+  .section-padding-sm { padding: 30px 0; }
+  .section-title { font-size: 1.6rem; margin-bottom: 0.8rem; }
+  .section-desc  { font-size: 0.9rem; margin-bottom: 1.5rem; padding: 0 10px; }
+  .btn { padding: 10px 20px !important; font-size: 0.85rem !important; width: auto; justify-content: center; }
+  .btn-wrap-mobile { flex-direction: row; flex-wrap: wrap; justify-content: center; width: 100%; gap: 10px !important; }
   
   /* Hero specific */
-  .hero-bg-animated { min-height: 85vh !important; }
-  .hero-content { padding-top: 80px !important; text-align: center; }
-  .hero-title { font-size: 2.2rem !important; }
+  .hero-bg-animated { min-height: auto !important; padding: 80px 0 40px 0; }
+  .hero-content { padding-top: 40px !important; text-align: center; margin: 0 auto; }
+  .hero-title { font-size: 1.8rem !important; line-height: 1.2 !important; margin-bottom: 12px !important; }
+  .hero-badge { font-size: 0.7rem; padding: 5px 12px; margin-bottom: 12px; letter-spacing: 1px; }
+  .hero-desc { font-size: 0.9rem; margin-bottom: 24px; margin-left: auto; margin-right: auto; }
   .hero-stats { justify-content: center; padding-top: 20px !important; border-top: none !important; }
-  .hero-stat-item { padding: 0 14px !important; margin: 0 0 16px 0 !important; border: none !important; align-items: center; text-align: center; display: flex; flex-direction: column; width: 45%; }
+  .hero-stat-item { padding: 0 10px !important; margin: 0 0 15px 0 !important; border: none !important; align-items: center; text-align: center; display: flex; flex-direction: column; width: 45%; }
   
   /* Grid layouts */
-  .grid-mobile-stack { grid-template-columns: 1fr !important; gap: 30px !important; }
+  .grid-mobile-stack { grid-template-columns: 1fr !important; gap: 20px !important; }
   .locations-grid { grid-template-columns: repeat(2, 1fr) !important; gap: 10px; }
-  .location-badge { font-size: 0.8rem; padding: 10px; }
+  .location-badge { font-size: 0.75rem; padding: 8px; }
 }
 
 @media (max-width: 480px) {
-  .section-title { font-size: 1.5rem; }
-  .hero-title { font-size: 1.8rem !important; }
-  .stat-counter { font-size: 2.2rem; }
-  .glass-card { padding: 24px !important; }
-  .hero-stat-item { width: 100%; }
+  .section-title { font-size: 1.4rem; }
+  .hero-title { font-size: 1.5rem !important; }
+  .stat-counter { font-size: 1.8rem; }
+  .glass-card { padding: 18px !important; }
+  .hero-stat-item { width: 45%; }
+  .btn-wrap-mobile { gap: 8px !important; }
+  .btn-wrap-mobile .btn { flex: 1 1 calc(50% - 8px); padding: 10px 5px; }
+  .btn-wrap-mobile .btn:last-child { flex: 1 1 100%; }
 }
 
 @keyframes spin-slow {

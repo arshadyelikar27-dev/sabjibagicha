@@ -63,39 +63,13 @@ export default function Home({ setCurrentPage }) {
         >
           <div style={{ maxWidth: '760px' }}>
             {/* Badge */}
-            <div
-              className="reveal"
-              style={{
-                display: 'inline-flex', alignItems: 'center', gap: '8px',
-                background: 'rgba(16,185,129,0.15)',
-                border: '1px solid rgba(52,211,153,0.4)',
-                color: '#6ee7b7',
-                padding: '7px 18px', borderRadius: '999px',
-                fontSize: '0.82rem', fontWeight: 700,
-                textTransform: 'uppercase', letterSpacing: '1.5px',
-                marginBottom: '22px',
-                WebkitBackdropFilter: 'blur(8px)',
-                backdropFilter: 'blur(8px)',
-              }}
-            >
+            <div className="reveal hero-badge">
               <ShieldCheck size={14} />
               100% Organic Terrace Farming • Maharashtra
             </div>
 
             {/* Headline */}
-            <h1
-              className="reveal hero-title"
-              style={{
-                fontSize: 'clamp(2.4rem, 6vw, 4rem)',
-                fontWeight: 900,
-                color: '#ffffff',
-                lineHeight: 1.1,
-                marginBottom: '22px',
-                textShadow: '0 4px 16px rgba(0,0,0,0.3)',
-                fontFamily: 'var(--font-secondary)',
-                letterSpacing: '-1px',
-              }}
-            >
+            <h1 className="reveal hero-title">
               Fresh Organic Veggies<br />
               <span
                 style={{
@@ -110,17 +84,7 @@ export default function Home({ setCurrentPage }) {
             </h1>
 
             {/* Description */}
-            <p
-              className="reveal"
-              style={{
-                fontSize: 'clamp(1rem, 2.2vw, 1.2rem)',
-                color: '#a7f3d0',
-                marginBottom: '38px',
-                lineHeight: 1.7,
-                maxWidth: '580px',
-                fontWeight: 500,
-              }}
-            >
+            <p className="reveal hero-desc">
               {siteData.home.about.description}
             </p>
 
