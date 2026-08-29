@@ -58,7 +58,7 @@ export default function Home({ setCurrentPage }) {
 
         {/* Hero Content */}
         <div
-          className="container"
+          className="container hero-content"
           style={{ position: 'relative', zIndex: 2, padding: '100px 24px 80px' }}
         >
           <div style={{ maxWidth: '760px' }}>
@@ -84,7 +84,7 @@ export default function Home({ setCurrentPage }) {
 
             {/* Headline */}
             <h1
-              className="reveal"
+              className="reveal hero-title"
               style={{
                 fontSize: 'clamp(2.4rem, 6vw, 4rem)',
                 fontWeight: 900,
@@ -126,7 +126,7 @@ export default function Home({ setCurrentPage }) {
 
             {/* CTA Buttons */}
             <div
-              className="reveal"
+              className="reveal btn-wrap-mobile"
               style={{ display: 'flex', flexWrap: 'wrap', gap: '14px', marginBottom: '50px' }}
             >
               <a
@@ -162,7 +162,7 @@ export default function Home({ setCurrentPage }) {
 
             {/* Stats Row */}
             <div
-              className="reveal stagger"
+              className="reveal stagger hero-stats"
               style={{
                 display: 'flex', flexWrap: 'wrap', gap: '0',
                 borderTop: '1px solid rgba(255,255,255,0.12)',
@@ -172,7 +172,7 @@ export default function Home({ setCurrentPage }) {
               {STATS.map((s, i) => (
                 <div
                   key={i}
-                  className="reveal"
+                  className="reveal hero-stat-item"
                   style={{
                     padding: '0 28px 0 0',
                     borderRight: i < STATS.length - 1 ? '1px solid rgba(255,255,255,0.12)' : 'none',
@@ -216,6 +216,7 @@ export default function Home({ setCurrentPage }) {
       <section className="section" style={{ background: '#ffffff' }}>
         <div className="container">
           <div
+            className="grid-mobile-stack"
             style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
@@ -273,7 +274,7 @@ export default function Home({ setCurrentPage }) {
               }}>
                 {siteData.home.about.description} We believe that pesticide-free vegetables grown locally contribute directly to the health, well-being, and financial savings of every family across Maharashtra.
               </p>
-              <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
+              <div className="btn-wrap-mobile" style={{ display: 'flex', gap: '14px', flexWrap: 'wrap' }}>
                 <button onClick={() => handleNavigate('about-us')} className="btn btn-primary">
                   Learn More <ArrowRight size={16} />
                 </button>
@@ -518,7 +519,7 @@ export default function Home({ setCurrentPage }) {
             {siteData.home.cta.description}
           </p>
           <div
-            className="reveal"
+            className="reveal btn-wrap-mobile"
             style={{ display: 'flex', justifyContent: 'center', gap: '18px', flexWrap: 'wrap' }}
           >
             <a

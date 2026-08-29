@@ -68,7 +68,7 @@ export default function Reviews() {
       {/* ── Stats ── */}
       <section className="section-padding-sm" style={{ background: '#ffffff', borderBottom: '1px solid #c8f0db' }}>
         <div className="container">
-          <div className="stagger" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px', textAlign: 'center' }}>
+          <div className="stagger grid-mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px', textAlign: 'center' }}>
             {siteData.reviewsPage.stats.map((stat, i) => (
               <div
                 key={i}
@@ -143,7 +143,7 @@ export default function Reviews() {
               boxShadow: 'var(--shadow-lg)',
               overflow: 'hidden',
             }}>
-              <div style={{
+              <div className="grid-mobile-stack" style={{
                 display: 'grid',
                 gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
                 gap: '0', alignItems: 'stretch',
@@ -182,7 +182,7 @@ export default function Reviews() {
         <div className="container">
           <h2 className="section-title reveal">{siteData.reviewsPage.customerReviewsTitle}</h2>
           <p className="section-desc reveal">Verified testimonials from customer terrace setups</p>
-          <div className="stagger" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '28px' }}>
+          <div className="stagger grid-mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))', gap: '28px' }}>
             {siteData.reviewsPage.customerReviews.map((rev, i) => (
               <div
                 key={i}
@@ -292,7 +292,7 @@ export default function Reviews() {
                 <label className="input-label" htmlFor="review-content">Your review:</label>
                 <textarea id="review-content" className="input-control" rows="4" placeholder="Tell people your genuine review about our setup and weekly assistance" value={content} onChange={(e) => setContent(e.target.value)} required />
               </div>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '20px' }}>
+              <div className="grid-mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px', marginBottom: '20px' }}>
                 <div>
                   <label className="input-label" htmlFor="review-name">Your name:</label>
                   <input type="text" id="review-name" className="input-control" placeholder="Your name" value={name} onChange={(e) => setName(e.target.value)} required />

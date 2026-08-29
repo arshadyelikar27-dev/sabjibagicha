@@ -66,7 +66,7 @@ export default function Contact() {
         <div className="container">
           <h2 className="section-title reveal">{siteData.contactPage.getInTouchTitle}</h2>
           <p className="section-desc reveal">Reach out directly via phone or email for quick quotes and queries</p>
-          <div style={{
+          <div className="grid-mobile-stack" style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
             gap: '28px', maxWidth: '860px', margin: '0 auto',
@@ -140,7 +140,7 @@ export default function Contact() {
           <h3 className="reveal" style={{ fontSize: '1.5rem', textAlign: 'center', color: '#011a10', marginBottom: '28px', fontWeight: 800 }}>
             Follow Us on Social Media
           </h3>
-          <div className="stagger" style={{ display: 'flex', justifyContent: 'center', gap: '18px', flexWrap: 'wrap' }}>
+          <div className="stagger btn-wrap-mobile" style={{ display: 'flex', justifyContent: 'center', gap: '18px', flexWrap: 'wrap' }}>
             {SOCIALS.map((s, i) => (
               <a
                 key={i}
@@ -184,7 +184,7 @@ export default function Contact() {
             </p>
 
             <form onSubmit={handleFormSubmit}>
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '20px', marginBottom: '20px' }}>
+              <div className="grid-mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px', marginBottom: '20px' }}>
                 <div>
                   <label className="input-label" htmlFor="first-name">
                     First Name <span style={{ color: '#ef4444' }}>*</span>
@@ -264,13 +264,6 @@ export default function Contact() {
 
       {showToast && <Toast message={toastMsg} type="success" onClose={() => setShowToast(false)} />}
 
-      <style>{`
-        @media (max-width: 600px) {
-          form > div[style*="gridTemplateColumns: '1fr 1fr'"] {
-            grid-template-columns: 1fr !important;
-          }
-        }
-      `}</style>
     </div>
   );
 }

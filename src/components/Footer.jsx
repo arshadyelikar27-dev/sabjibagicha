@@ -21,7 +21,7 @@ export default function Footer({ setCurrentPage }) {
       borderTop: '5px solid var(--accent-gold)'
     }}>
       <div className="container">
-        <div style={{
+        <div className="grid-mobile-stack" style={{
           display: 'grid',
           gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
           gap: '40px',

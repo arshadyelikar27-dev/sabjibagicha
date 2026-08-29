@@ -55,7 +55,7 @@ export default function Services({ setCurrentPage }) {
             Click "More Info" on any service to view photographs of real project works
           </p>
           <div
-            className="stagger"
+            className="stagger grid-mobile-stack"
             style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(310px, 1fr))',
@@ -118,7 +118,7 @@ export default function Services({ setCurrentPage }) {
             Transparent and reasonable pricing packages for customized installation and upkeep
           </p>
 
-          <div style={{
+          <div className="grid-mobile-stack" style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
             gap: '30px',
@@ -207,7 +207,7 @@ export default function Services({ setCurrentPage }) {
           <p className="reveal" style={{ color: '#a7f3d0', maxWidth: '520px', margin: '0 auto 34px', fontWeight: 500, fontSize: '1.05rem' }}>
             Get a free consultation and estimate for your terrace space today.
           </p>
-          <div className="reveal" style={{ display: 'flex', justifyContent: 'center', gap: '16px', flexWrap: 'wrap' }}>
+          <div className="reveal btn-wrap-mobile" style={{ display: 'flex', justifyContent: 'center', gap: '16px', flexWrap: 'wrap' }}>
             <a href={siteData.contactDetails.whatsappUrl} target="_blank" rel="noreferrer" className="btn btn-whatsapp" style={{ padding: '14px 34px' }}>
               <MessageCircle size={18} /> WhatsApp
             </a>

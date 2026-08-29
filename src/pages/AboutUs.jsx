@@ -46,7 +46,7 @@ export default function AboutUs() {
       {/* ── Intro + Image ── */}
       <section className="section" style={{ backgroundColor: '#ffffff' }}>
         <div className="container">
-          <div style={{
+          <div className="grid-mobile-stack" style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))',
             gap: '52px', alignItems: 'center',
@@ -95,7 +95,7 @@ export default function AboutUs() {
               </p>
 
               {/* Mission & Vision */}
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '16px' }}>
+              <div className="grid-mobile-stack" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '16px' }}>
                 <div style={{
                   padding: '20px', borderRadius: 'var(--radius-sm)',
                   background: 'linear-gradient(135deg, #f0fdf6, #e8fdf2)',
@@ -323,9 +323,6 @@ export default function AboutUs() {
         .ach-overlay { display: flex !important; }
         div:hover .ach-overlay { opacity: 1 !important; }
         div:hover img { transform: scale(1.04); }
-        @media (max-width: 600px) {
-          [style*="gridTemplateColumns: '1fr 1fr'"] { grid-template-columns: 1fr !important; }
-        }
       `}</style>
     </div>
   );

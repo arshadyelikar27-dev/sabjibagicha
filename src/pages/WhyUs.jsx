@@ -61,7 +61,7 @@ export default function WhyUs({ setCurrentPage }) {
             What makes us the preferred choice for terrace farming installations across Maharashtra
           </p>
           <div
-            className="stagger"
+            className="stagger grid-mobile-stack"
             style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '28px' }}
           >
             {siteData.whyUs.strengths.map((strength, index) => (
@@ -98,7 +98,7 @@ export default function WhyUs({ setCurrentPage }) {
       {/* ── Benefits & Differences ── */}
       <section className="section" style={{ background: '#ffffff' }}>
         <div className="container">
-          <div style={{
+          <div className="grid-mobile-stack" style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))',
             gap: '36px',
@@ -203,7 +203,7 @@ export default function WhyUs({ setCurrentPage }) {
           </p>
 
           <div
-            className="stagger"
+            className="stagger grid-mobile-stack"
             style={{
               display: 'grid',
               gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
@@ -241,7 +241,7 @@ export default function WhyUs({ setCurrentPage }) {
         <div className="container">
           <h2 className="section-title reveal">What Our Customers Say</h2>
           <div
-            className="stagger"
+            className="stagger grid-mobile-stack"
             style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '28px' }}
           >
             {siteData.whyUs.testimonials.map((test, i) => (
@@ -288,7 +288,7 @@ export default function WhyUs({ setCurrentPage }) {
             </a>{' '}
             or contact us. Let's turn your terrace into a green, money-saving, organic paradise 🌿
           </p>
-          <div className="reveal" style={{ display: 'flex', justifyContent: 'center', gap: '16px', flexWrap: 'wrap' }}>
+          <div className="reveal btn-wrap-mobile" style={{ display: 'flex', justifyContent: 'center', gap: '16px', flexWrap: 'wrap' }}>
             <a href={`tel:${siteData.contactDetails.phone}`} className="btn btn-call" style={{ padding: '14px 34px' }}>
               <Phone size={18} /> Call {siteData.contactDetails.phone}
             </a>
